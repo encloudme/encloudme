@@ -26,18 +26,18 @@
   <text x="25" y="120" class="stat-label">Evening (18-24)</text>
   <text x="135" y="120" class="stat-val">110 (37%)</text>
   <rect x="190" y="113" width="160" height="6" rx="3" fill="#eaeef2"/>
-  <rect x="190" y="113" width="58.7" height="6" rx="3" fill="#0969da"/>
+  <rect x="190" y="113" width="58.5" height="6" rx="3" fill="#0969da"/>
 
   <text x="25" y="140" class="stat-label">Night (00-06)</text>
-  <text x="135" y="140" class="stat-val">107 (36%)</text>
+  <text x="135" y="140" class="stat-val">108 (36%)</text>
   <rect x="190" y="133" width="160" height="6" rx="3" fill="#eaeef2"/>
-  <rect x="190" y="133" width="57.1" height="6" rx="3" fill="#0969da"/>
+  <rect x="190" y="133" width="57.4" height="6" rx="3" fill="#0969da"/>
 
 
   <line x1="25" y1="158" x2="355" y2="158" stroke="#d0d7de" stroke-width="1"/>
 
   <g transform="translate(25, 180)">
-    <text x="0" y="0" class="footer-text">Weekdays (Mon-Fri): <tspan class="stat-val">204 (68%)</tspan></text>
+    <text x="0" y="0" class="footer-text">Weekdays (Mon-Fri): <tspan class="stat-val">205 (68%)</tspan></text>
     <text x="180" y="0" class="footer-text">Weekends (Sat-Sun): <tspan class="stat-val">96 (32%)</tspan></text>
   </g>
 </svg>
